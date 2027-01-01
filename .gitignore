@@ -1,0 +1,19 @@
+# Python / 虚拟环境 / 缓存
+.venv/
+__pycache__/
+*.pyc
+.reasonix/
+*.log
+
+# 大文件 / 第三方工具 / 数据（不传 GitHub）
+Blocks/
+tools/
+_wheels/
+data/
+*.zip
+*.whl
+*.exe
+
+# 备份文件
+*.bak
+*.bak_*
